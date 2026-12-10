@@ -4,8 +4,8 @@ variable "region" {
   default     = "germanywestcentral"
 }
 
-variable "project_name" {
-  description = "Shortened project name used in prefixes"
+variable "project_prefix" {
+  description = "Prefix used in resource names"
   type        = string
   default     = "azl"
 }
