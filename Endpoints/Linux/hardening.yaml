@@ -4,6 +4,7 @@
   become: true
   roles:
     - user_management
+    - ssh_hardening
 
 
 
