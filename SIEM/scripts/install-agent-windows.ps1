@@ -67,13 +67,13 @@ else {
 
 Write-Host "[3/4] Configuring Windows audit policies..."
 
-auditpol /set /subcategory:"Process Creation" /success:enable
+auditpol /set /subcategory:"{0CCE922B-69AE-11D9-BED3-505054503030}" /success:enable
 
 if ($LASTEXITCODE -ne 0) {
     throw "Failed to configure Process Creation auditing."
 }
 
-auditpol /set /subcategory:"Security Group Management" /success:enable /failure:enable
+auditpol /set /subcategory:"{0CCE9237-69AE-11D9-BED3-505054503030}" /success:enable /failure:enable
 
 if ($LASTEXITCODE -ne 0) {
     throw "Failed to configure Security Group Management auditing."
